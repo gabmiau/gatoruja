@@ -1,0 +1,23 @@
+
+.imagem {
+border: 2px solid blue;
+padding: 30px;
+height: 450px;
+width: 450px;
+margin: auto;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+border-radius: 5%;
+}
+.imagem p {
+color: red;
+font-weight: bold;
+text-align: justify;
+}
+.imagem img {
+border-radius: 10px;
+max-width: 100%;
+height: auto;
+}
